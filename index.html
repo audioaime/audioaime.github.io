@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AudioAI | The Future of Intelligent Sound</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .hero-gradient { background: radial-gradient(circle at 50% 50%, #f8fafc 0%, #e2e8f0 100%); }
+        .feature-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 glass border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"></path></svg>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight">AudioAI</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#features" class="hover:text-indigo-600 transition">Features</a>
+                    <a href="#solutions" class="hover:text-indigo-600 transition">Solutions</a>
+                    <a href="#pricing" class="hover:text-indigo-600 transition">Pricing</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="text-sm font-medium text-slate-600 hover:text-slate-900">Sign in</button>
+                    <button class="bg-indigo-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+                        Get Started Free
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 px-4 hero-gradient">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold uppercase tracking-wider mb-6">
+                Now in Private Beta: Real-time Audio Translation
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 tracking-tight leading-tight">
+                Transform Sound into <span class="text-indigo-600">Actionable Intelligence</span>
+            </h1>
+            <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                The all-in-one AI audio workstation. Transcribe, clean, and clone voices with 99.9% accuracy in over 50+ languages.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-slate-900 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-800 transition shadow-xl">
+                    Start Building for Free
+                </button>
+                <button class="bg-white border border-slate-200 text-slate-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-50 transition">
+                    Book a Demo
+                </button>
+            </div>
+            
+            <div class="mt-16 relative mx-auto max-w-4xl">
+                <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1551288049-bbbda536339a?auto=format&fit=crop&q=80&w=2000" alt="AudioAI Dashboard" class="w-full">
+                </div>
+                <div class="absolute -bottom-6 -right-6 hidden lg:block bg-white p-6 rounded-xl shadow-2xl border border-slate-100 max-w-[240px] text-left">
+                    <p class="text-xs font-bold text-indigo-600 mb-2 uppercase">Live Transcription</p>
+                    <p class="text-sm italic text-slate-500 italic">"The user feedback suggests that the interface is highly intuitive..."</p>
+                    <div class="mt-3 flex items-center gap-2">
+                        <div class="h-2 flex-1 bg-indigo-100 rounded-full overflow-hidden">
+                            <div class="h-full bg-indigo-600 w-3/4"></div>
+                        </div>
+                        <span class="text-[10px] font-bold">98% Match</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 border-y border-slate-200 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-center text-sm font-semibold text-slate-400 uppercase tracking-widest mb-8">Trusted by teams at</p>
+            <div class="flex flex-wrap justify-center gap-12 opacity-50 grayscale">
+                <span class="text-2xl font-bold italic">Spotify</span>
+                <span class="text-2xl font-bold italic">Logitech</span>
+                <span class="text-2xl font-bold italic">Gartner</span>
+                <span class="text-2xl font-bold italic">Postman</span>
+                <span class="text-2xl font-bold italic">Discord</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-24 px-4 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Everything you need to master audio</h2>
+                <p class="text-slate-600 max-w-xl mx-auto">Skip the manual editing. Let our neural engines handle the heavy lifting so you can focus on the story.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">AI Noise Cancellation</h3>
+                    <p class="text-slate-600 leading-relaxed">Remove street noise, fan hum, and room reverb instantly. Achieve studio-quality sound from your bedroom.</p>
+                </div>
+
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Instant Transcription</h3>
+                    <p class="text-slate-600 leading-relaxed">Turn 1 hour of audio into a 99% accurate transcript in less than 2 minutes with automatic speaker labels.</p>
+                </div>
+
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Voice Cloning</h3>
+                    <p class="text-slate-600 leading-relaxed">Fix audio mistakes by typing text. Our AI generates your voice to patch the audio seamlessly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-24 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Simple, Scalable Pricing</h2>
+                <p class="text-slate-600">Start for free, then upgrade as you grow.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="p-8 border border-slate-200 rounded-2xl">
+                    <h3 class="font-bold text-lg mb-2">Starter</h3>
+                    <div class="mb-6"><span class="text-4xl font-extrabold">$0</span><span class="text-slate-500">/mo</span></div>
+                    <ul class="space-y-4 mb-8 text-slate-600 text-sm">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> 60 mins transcription /mo</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Standard Noise Removal</li>
+                        <li class="flex items-center gap-2 text-slate-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Voice Cloning</li>
+                    </ul>
+                    <button class="w-full py-3 border border-slate-200 rounded-lg font-bold hover:bg-slate-50 transition">Get Started</button>
+                </div>
+
+                <div class="p-8 border-2 border-indigo-600 rounded-2xl relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-indigo-600 text-white px-4 py-1 rounded-full text-xs font-bold">MOST POPULAR</div>
+                    <h3 class="font-bold text-lg mb-2">Professional</h3>
+                    <div class="mb-6"><span class="text-4xl font-extrabold">$29</span><span class="text-slate-500">/mo</span></div>
+                    <ul class="space-y-4 mb-8 text-slate-600 text-sm">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> 10 hours transcription /mo</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Advanced AI Audio Cleanup</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> 5 Custom Voice Clones</li>
+                    </ul>
+                    <button class="w-full py-3 bg-indigo-600 text-white rounded-lg font-bold hover:bg-indigo-700 transition">Start Free Trial</button>
+                </div>
+
+                <div class="p-8 border border-slate-200 rounded-2xl">
+                    <h3 class="font-bold text-lg mb-2">Enterprise</h3>
+                    <div class="mb-6"><span class="text-4xl font-extrabold">Custom</span></div>
+                    <ul class="space-y-4 mb-8 text-slate-600 text-sm">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Unlimited transcription</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> API access & Webhooks</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg> Dedicated Account Manager</li>
+                    </ul>
+                    <button class="w-full py-3 bg-slate-900 text-white rounded-lg font-bold hover:bg-slate-800 transition">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-4 bg-indigo-600">
+        <div class="max-w-4xl mx-auto text-center text-white">
+            <h2 class="text-4xl font-bold mb-8 italic">"AudioAI has halved our podcast production time. It's essentially magic."</h2>
+            <p class="mb-8 font-medium">— Sarah Jenkins, Head of Content at StartupHub</p>
+            <button class="bg-white text-indigo-600 px-10 py-5 rounded-full font-bold text-xl hover:bg-slate-100 transition shadow-2xl">
+                Get Started Now
+            </button>
+        </div>
+    </section>
+
+    <footer class="py-12 px-4 border-t border-slate-200 bg-slate-50">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <div class="w-6 h-6 bg-indigo-600 rounded flex items-center justify-center">
+                        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"></path></svg>
+                    </div>
+                    <span class="font-bold">AudioAI</span>
+                </div>
+                <p class="text-xs text-slate-500">Built for the next generation of sound.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm mb-4">Product</h4>
+                <ul class="text-xs space-y-2 text-slate-500">
+                    <li><a href="#" class="hover:text-indigo-600">Transcription</a></li>
+                    <li><a href="#" class="hover:text-indigo-600">Voice Synthesis</a></li>
+                    <li><a href="#" class="hover:text-indigo-600">API Docs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm mb-4">Company</h4>
+                <ul class="text-xs space-y-2 text-slate-500">
+                    <li><a href="#" class="hover:text-indigo-600">About</a></li>
+                    <li><a href="#" class="hover:text-indigo-600">Careers</a></li>
+                    <li><a href="#" class="hover:text-indigo-600">Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm mb-4">Support</h4>
+                <ul class="text-xs space-y-2 text-slate-500">
+                    <li><a href="#" class="hover:text-indigo-600">Help Center</a></li>
+                    <li><a href="#" class="hover:text-indigo-600">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-indigo-600">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-200 text-center text-[10px] text-slate-400">
+            © 2026 AudioAI Inc. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
